@@ -1,0 +1,71 @@
+Q
+Qwen3.8 27B
+অনলাইন
+👁 ছবি
+Telegram
+Create for free fire panel
+Here is a complete, single-file HTML/CSS/JS solution for a Free Fire Panel (often used for redeeming codes, checking stats, or managing VIP status).
+
+This design uses the classic Free Fire aesthetic: Dark background, orange/yellow accents, angular shapes, and bold typography.
+
+Features:
+1. Responsive Design: Works on mobile and desktop.
+2. Code Redeem Section: Interactive input field with "Success/Error" feedback.
+3. Stats Dashboard: Displays fictional player stats (Level, Diamonds, Wins).
+4. VIP Status: Visual indicator for premium status.
+5. Animations: Hover effects and loading states.
+
+How to Use:
+1. Copy the code below.
+2. Save it as index.html.
+3. Open it in any web browser.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Fire Panel - Admin Dashboard</title>
+    <style>
+        /* --- GLOBAL STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0d0d12;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255, 140, 0, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(255, 200, 0, 0.05) 0%, transparent 40%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* --- HEADER --- */
+        header {
+            width: 100%;
+            max-width: 800px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 140, 0, 0.2);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #ff8c00;
+            text-shadow: 0 0 10
